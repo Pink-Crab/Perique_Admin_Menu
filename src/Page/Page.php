@@ -31,7 +31,7 @@ interface Page {
 	 */
 	public function parent_slug(): ?string;
 	/**
-	 * @return string
+	 * @return non-falsy-string
 	 */
 	public function slug(): string;
 	/**
