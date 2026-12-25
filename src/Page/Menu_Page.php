@@ -119,10 +119,10 @@ abstract class Menu_Page implements Page {
 	}
 
 	/**
-	 * @return string
+	 * @return non-falsy-string
 	 */
 	public function slug(): string {
-		if ( $this->page_slug === '' ) {
+		if ( empty( $this->page_slug ) ) {
 			throw Page_Exception::undefined_property( 'page_slug', $this ); // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped, escaped in exception.
 		}
 		return $this->page_slug;

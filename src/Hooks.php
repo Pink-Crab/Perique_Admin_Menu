@@ -45,4 +45,13 @@ class Hooks {
 	 * Hook for action triggered after each in a group is registered
 	 */
 	public const ENQUEUE_GROUP = self::HOOK_PREFIX . 'enqueue_group';
+
+	/**
+	 * Fired from Page_Middleware::tear_down() once admin-menu has finished
+	 * scanning every registration class for Abstract_Group instances. Passes
+	 * the populated Group_Page_Registry as the only argument so downstream
+	 * modules can iterate Group-declared page classes and add DI rules
+	 * before WP fires admin_menu (where pages are materialised).
+	 */
+	public const GROUPS_PROCESSED = self::HOOK_PREFIX . 'groups_processed';
 }
