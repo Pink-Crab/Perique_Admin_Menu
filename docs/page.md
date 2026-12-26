@@ -151,7 +151,7 @@ class My_Page extends Menu_Page {
    }
 }
 ```
-> Please note this is fired after the [Groups enqueue()](#public-function-enqueue-abstract_group-group-page-page--void) method
+> Please note this is fired after the [Groups enqueue()](group.md#public-function-enqueue-abstract_group-group-page-page--void) method
 
 ---
 
@@ -173,7 +173,7 @@ class My_Page extends Menu_Page {
 }
 ```
 
-> Please note this is fired after the [Groups load()](#public-function-load-abstract_group-group-page-page--void) method
+> Please note this is fired after the [Groups load()](group.md#public-function-load-abstract_group-group-page-page--void) method
 
 It is possible to update the `view_data` property in this method, which will be passed to the view template. This allows for form handling to carried out in this method and have any updated values represented in the view.
 
